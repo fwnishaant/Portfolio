@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #05070f;
+  --bg-2: #0b1124;
+  --line: #1c2540;
+  --text: #e6edf7;
+  --muted: #8a94a7;
+  --cyan: #22d3ee;
+  --violet: #8b5cf6;
+  --success: #34d399;
+  --danger: #f43f5e;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-cyan: var(--cyan);
+  --color-violet: var(--violet);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --font-display: var(--nf-display), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--nf-body), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--nf-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: dark;
+  background: var(--bg);
+}
+
+body {
+  /* Transparent on purpose: the fixed 3D layer sits behind the page; html carries the base colour. */
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--cyan) 35%, transparent);
+  color: var(--text);
+}
+
+.label-mono {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes scrollcue {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(200%); }
+}
+
+[data-antara-phase] {
+  transition: color 0.4s ease;
+}
+[data-antara-phase][data-phase="failed"] {
+  color: var(--danger);
+}
+[data-antara-phase][data-phase="recovered"] {
+  color: var(--success);
+}

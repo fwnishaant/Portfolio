@@ -25,7 +25,8 @@ The project's long-term memory. Read this first when resuming work.
 - Environment: Windows 11, Node 26.13, npm 11.20, git 2.56, Next.js 16.4.6 (Turbopack), React 19.3, three 0.187, R3F 9.8, drei 10.7.
 
 ## Deployment notes
-- Site base URL is a **placeholder**: `https://nishant-tubnani.vercel.app` (src/lib/siteUrl.ts). Set `NEXT_PUBLIC_SITE_URL` at build time once the real URL exists (affects OG image URL, sitemap, robots, JSON-LD).
+- **Live site:** https://portfolio-six-phi-bo353delb2.vercel.app (Vercel, auto-deploys on every push to `main`). Base URL lives in `src/lib/siteUrl.ts` (or set `NEXT_PUBLIC_SITE_URL`).
+- **GitHub:** https://github.com/fwnishaant/Portfolio (public). History was squashed to one clean commit before the first push; a local-only `backup/pre-squash` branch holds the old history and must never be pushed.
 - Static export: `npm run build` → `out/`. Deploy `out/` (or let Vercel run the build).
 - To add the live ANTARA demo or resume: set `liveUrl` / `resumeUrl` in `src/content/site.ts` (resume PDF goes in `public/`). Buttons appear automatically.
 

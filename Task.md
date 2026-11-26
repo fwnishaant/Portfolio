@@ -49,4 +49,4 @@ Order matters: the content works without 3D first, then 3D is layered on.
 - [x] 5.2 Accessibility audit (keyboard, contrast, screen-reader labels)
 - [x] 5.3 Lighthouse mobile ≥ 80 / 95 / 95 (Perf / A11y / SEO)
 - [x] 5.4 Cross-browser check: Chrome, Edge, Firefox; Android-size viewport
-- [ ] 5.5 Deploy to Vercel (**needs Nishant's OK**)
+- [x] 5.5 Deploy to Vercel (https://portfolio-six-phi-bo353delb2.vercel.app)

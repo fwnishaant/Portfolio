@@ -30,7 +30,10 @@ describe("site content", () => {
   test("optional links are null, never placeholders", () => {
     expect(site.projects.antara.liveUrl).toBeNull();
     expect(site.projects.medflow.liveUrl).toBeNull();
-    expect(site.person.resumeUrl).toBeNull();
+  });
+
+  test("resume is offered as a site-hosted PDF", () => {
+    expect(site.person.resumeUrl).toBe("/Nishant-Tubnani-Resume.pdf");
   });
 
   test("every URL is https", () => {

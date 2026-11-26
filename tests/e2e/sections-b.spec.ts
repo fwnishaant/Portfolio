@@ -30,8 +30,12 @@ test("contact has email, LinkedIn and GitHub links", async ({ page }) => {
   await expect(s.locator(`a[href="${site.person.github}"]`)).toBeAttached();
 });
 
-test("no resume download while resumeUrl is null", async ({ page }) => {
-  await expect(page.getByText(/download resume/i)).toHaveCount(0);
+test("resume download links to a PDF that is served", async ({ page, request }) => {
+  const link = page.locator("#contact").getByRole("link", { name: site.ui.downloadResume });
+  await expect(link).toHaveAttribute("href", "/Nishant-Tubnani-Resume.pdf");
+  const res = await request.get("/Nishant-Tubnani-Resume.pdf");
+  expect(res.status()).toBe(200);
+  expect(res.headers()["content-type"]).toMatch(/^application\/pdf/);
 });
 
 test("no phone number on the page", async ({ page }) => {

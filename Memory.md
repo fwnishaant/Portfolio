@@ -5,6 +5,7 @@ The project's long-term memory. Read this first when resuming work.
 ## Decisions (newest first)
 | Date | Decision | Why | Decided by |
 |---|---|---|---|
+| 2026-11-26 | Resume PDF published as-is at /Nishant-Tubnani-Resume.pdf (contains phone number and "Oodoo" spelling) | Nishant chose to publish it unchanged; the website itself still never shows the phone | Nishant |
 | 2026-11-26 | Phones boot the 3D on first interaction (or 8 s); static constellation shows first, then cross-fades | Mobile Lighthouse TBT 1,060 ms → 110 ms (Perf 73 → 96) | Claude |
 | 2026-11-26 | Moved project to D:/Projects/Portfolio | C: drive full | Nishant |
 | 2026-11-26 | Product.md + Design.md approved; open questions resolved (see Design §10) | Gate to start building | Nishant |
@@ -36,7 +37,6 @@ The project's long-term memory. Read this first when resuming work.
 
 ## Pending from Nishant (non-blocking)
 - ANTARA live demo URL (button hidden until then)
-- Resume PDF to place in `public/` (button hidden until then)
 
 ## Ideas (parked, not in v1)
 - Contact form via an email service

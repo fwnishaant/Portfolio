@@ -16,7 +16,7 @@ export const site: SiteContent = {
     email: "nishanttubnani@gmail.com",
     github: "https://github.com/fwnishaant",
     linkedin: "https://www.linkedin.com/in/nishant310806",
-    resumeUrl: null,
+    resumeUrl: "/Nishant-Tubnani-Resume.pdf",
   },
 
   nav: [
